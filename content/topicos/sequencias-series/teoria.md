@@ -19,6 +19,30 @@ Se não existe um limite real finito, a sequência diverge. Isso pode acontecer 
 - Para expressões exponenciais, compare bases e use limites conhecidos.
 - Se houver oscilação, procure subsequências com limites diferentes para provar que o limite não existe.
 
+### Limites notáveis de sequências {#limites-notaveis}
+
+Estes seis limites aparecem o tempo todo. Você pode usá-los direto ou como etapa de uma conta maior:
+
+- $\displaystyle\lim_{n\to\infty}\frac{\ln n}{n}=0$
+- $\displaystyle\lim_{n\to\infty}\sqrt[n]{n}=1$
+- $\displaystyle\lim_{n\to\infty}x^{1/n}=1$, para $x>0$
+- $\displaystyle\lim_{n\to\infty}x^{n}=0$, para $|x|<1$
+- $\displaystyle\lim_{n\to\infty}\left(1+\frac{x}{n}\right)^{n}=e^{x}$, para todo $x\in\mathbb{R}$
+- $\displaystyle\lim_{n\to\infty}\frac{x^{n}}{n!}=0$, para todo $x\in\mathbb{R}$
+
+**Exemplo 1: confronto.** Calcule $\displaystyle\lim_{n\to\infty}\frac{\cos n}{n}$.
+
+Como $-1\le\cos n\le1$, dividindo por $n>0$ temos
+$$-\frac1n\le\frac{\cos n}{n}\le\frac1n.$$
+Os dois extremos tendem a $0$. Pelo teorema do confronto, $\dfrac{\cos n}{n}\to0$.
+
+**Exemplo 2: aplicando $\ln$.** Calcule $\displaystyle\lim_{n\to\infty}\left(\frac{n+1}{n-1}\right)^{n}$.
+
+Seja $a_n$ o termo. Aplicando $\ln$ (que é contínua e injetiva),
+$$\ln a_n=n\ln\frac{n+1}{n-1}=\frac{\ln\frac{n+1}{n-1}}{\frac1n}.$$
+Esta é uma indeterminação $\frac00$. Com L'Hôpital em $x\to\infty$ obtemos $\ln a_n\to2$. Logo
+$$\lim_{n\to\infty}a_n=e^{2}.$$
+
 ## 2. Séries e somas parciais {#series}
 
 Uma série é a soma formal de infinitos termos:

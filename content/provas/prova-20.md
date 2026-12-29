@@ -44,14 +44,14 @@ cta: {"text": "Os testes de convergência e as séries de Taylor estão no tópi
 
 ## Determine a convergência ou divergência das séries abaixo. Justifique o teste utilizado e, caso seja possível, encontre a sua soma.
 
-### a) $\displaystyle\sum_{n=0}^{\infty}\frac{3^n}{5^n+1}$
+### a) $\displaystyle\sum_{n=0}^{\infty}\frac{3n}{5n+1}$
 
-1. $0<\dfrac{3^n}{5^n+1}<\dfrac{3^n}{5^n}=\left(\dfrac35\right)^n$.
-2. $\sum\left(\frac35\right)^n$ é geométrica com $r=\frac35<1$: converge. Pela **comparação**, a série converge.
-3. A soma exata não sai por fórmula elementar (o "$+1$" estraga a geométrica); a prova pede a soma só "caso seja possível".
+1. Olhe o termo geral com atenção: o $n$ do numerador aparece sem expoente, então $a_n=\dfrac{3n}{5n+1}$.
+2. Calcule o limite do termo. Divida numerador e denominador por $n$: $a_n=\dfrac{3}{5+\frac1n}\to\dfrac35$.
+3. Como $\lim a_n=\frac35\neq0$, o teste do termo geral (parte 1) diz que a série **diverge**. Não há soma a calcular.
 
-:::result{kind="converge"}
-**Converge** (comparação com a geométrica $\sum(3/5)^n$, que soma $\frac52$; a série dada soma menos que isso).
+:::result{kind="diverge"}
+**Diverge**, pelo teste do termo geral, porque $a_n\to\frac35\neq0$.
 :::
 
 ### b) $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^{n+1}}{n^4+1}$
